@@ -31,7 +31,7 @@ Always learning, always evolving, and building with purpose.
 ### Currently Working On
 
 - Developing my professional portfolio
-- Building a military performance tracking application
+- Building applications
 - Preparing for the CompTIA Security+ certification
 - Expanding my programming and technical skills
 
