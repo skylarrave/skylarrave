@@ -40,7 +40,9 @@ Always learning, always evolving, and building with purpose.
 ![HTML5](https://img.shields.io/badge/HTML5-F5DCE4?style=for-the-badge&logo=html5&logoColor=333333)
 ![CSS3](https://img.shields.io/badge/CSS3-F5DCE4?style=for-the-badge&logo=css3&logoColor=333333)
 ![GitHub](https://img.shields.io/badge/GitHub-F5DCE4?style=for-the-badge&logo=github&logoColor=333333)
+![Git](https://img.shields.io/badge/Git-F5DCE4?style=for-the-badge&logo=git&logoColor=333333)
 ![VS Code](https://img.shields.io/badge/VS%20Code-F5DCE4?style=for-the-badge&logo=visualstudiocode&logoColor=333333)
+![Python](https://img.shields.io/badge/Python-F5DCE4?style=for-the-badge&logo=python&logoColor=333333)
 
 ---
 
