@@ -2,7 +2,7 @@
 <h1 align="center">Hi, I'm Skylarr Barrington!</h1>
 
 <p align="center">
-  Aspiring Software Engineer | IT Student | Active Duty USAF
+  Aspiring Engineer | IT Student | Active Duty USAF
 </p>
 
 ---
